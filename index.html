@@ -317,7 +317,7 @@ footer b{color:var(--cream);font-weight:600}
 {
   /* ===== Troque aqui o número do WhatsApp (DDI 55 + DDD + número, só dígitos) ===== */
   const WA_NUMBER = "5582991017870";
-  const WA_TEXT = "Olá! Vim pelo site e gostaria de agendar uma consulta na Clínica LPC com o Dr. Lucas Pessoa Cardoso.";
+  const WA_TEXT = "Olá! Vim pelo site e gostaria de agendar uma consulta na Clínica LPC.";
   const waUrl = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(WA_TEXT);
   const fmtNum = n => { const d = n.replace(/^55/, ""); return "(" + d.slice(0, 2) + ") " + d.slice(2, d.length - 4) + "-" + d.slice(-4); };
   for (const a of document.querySelectorAll(".js-wa")) a.href = waUrl;
